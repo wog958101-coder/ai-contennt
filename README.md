@@ -31,7 +31,7 @@ This project is an AI Content Generation Dashboard built using Next.js, Drizzle 
 
 1. **Clone the Repository**
     \`\`\`bash
-    git clone https://github.com/Varunv003/Ai-content_generator-nextjs
+    git clone (https://github.com/wog958101-coder/ai-contennt.git)
     cd ai-content-generation-dashboard
     \`\`\`
 
